@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,525 rows loaded successfully,525 rows loaded successfully,PASS,Original raw CSV loaded and row count checked
+T02,Missing or empty input,Empty dataset detected,Empty dataset detected,PASS,Empty DataFrame test
+T03,Constraint violation,Negative quantity detected,1 invalid quantity record(s) detected,PASS,Test copy modified with negative quantity; original CSV unchanged
